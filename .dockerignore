@@ -1,0 +1,13 @@
+# Ignore the Python virtual environment
+venv/
+
+# Ignore Python bytecode and cache
+__pycache__/
+*.pyc
+
+# Ignore the local SQLite database file
+# We'll handle data persistence differently in Docker later if needed.
+chat_history.db
+
+# Ignore VS Code specific files
+.vscode/

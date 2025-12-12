@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Captain Codex</title>
+    
+    <!-- Google Fonts: Nunito -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <!-- highlight.js CSS for code block styling -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-content">
+                <h1>Captain Codex</h1>
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span>Online</span>
+                </div>
+            </div>
+            <button id="clear-chat-btn" title="Clear Conversation">
+                <i class="fa-solid fa-trash-can"></i>
+            </button>
+        </header>
+
+        <main id="chat-window" class="chat-window">
+            <!-- 
+              This hidden "typing" indicator is crucial.
+              The non-streaming script.js will find this element by its ID
+              and make it visible while waiting for the backend.
+            -->
+            <div id="typing-indicator" class="message bot-message typing-indicator">
+                <span></span><span></span><span></span>
+            </div>
+            <!-- Chat messages will be loaded and created here by script.js -->
+        </main>
+
+        <footer class="chat-footer">
+            <form id="chat-form" class="chat-form">
+                <input type="text" id="user-input" placeholder="Transmit your mission details..." autocomplete="off" required>
+                <button id="send-btn" type="submit" aria-label="Send Message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <!-- External libraries for Markdown and Code Highlighting -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+
+    <!-- Your custom application logic -->
+    <script src="script.js"></script>
+
+</body>
+</html>

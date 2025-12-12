@@ -1,0 +1,9 @@
+Starship Odyssey - Mission Directives
+
+PRIMARY DIRECTIVE:
+The primary mission of the Starship Odyssey is to chart unexplored nebulae in the Zeta-7 quadrant. All crew members must prioritize the collection of stellar cartography data. The mission codename is "Project Nebula Chart."
+
+SECONDARY DIRECTIVES:
+1.  **First Contact Protocol (Codeword: Stardust):** If intelligent life is encountered, standard non-interference protocols are to be followed. Report any such encounters immediately to Star Command.
+2.  **Resource Management:** The ship's power core runs on crystallized Dilithium. Energy consumption must be logged hourly. The Chief Engineer is responsible for maintaining core stability.
+3.  **Ship's AI - Captain Codex:** The onboard AI, Captain Codex, is responsible for crew assistance, data analysis, and maintaining the mission log. All interactions with Captain Codex are to be logged for performance analysis.
